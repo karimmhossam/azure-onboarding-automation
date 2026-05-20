@@ -149,6 +149,6 @@ and configuration.
 
 ## Author
 
-[Karim Soliman] — aspiring Azure Administrator / Cloud Engineer.
+Karim Soliman — aspiring Azure Administrator / Cloud Engineer.
 
 Find me on [LinkedIn](https://www.linkedin.com/in/karimmhossam/).
