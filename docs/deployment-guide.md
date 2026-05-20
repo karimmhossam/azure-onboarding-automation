@@ -73,7 +73,7 @@ In your SharePoint site:
 2. **Name**: `New Hires`
 3. **Create**
 
-Then add the columns described in [`sharepoint/list-schema.md`](../sharepoint/list-schema.md).
+Then add the columns described in [`list-schema.md`](list-schema.md).
 
 ## Step 4: Create the Power App
 
