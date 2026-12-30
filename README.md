@@ -127,25 +127,14 @@ and configuration.
 
 ## Repo structure
 ├── README.md
-├── docs/
-│   ├── architecture.md
-│   ├── deployment-guide.md
-│   ├── security-model.md
-│   ├── monitoring.md
-│   └── lessons-learned.md
-├── power-app/
-│   └── onboarding-form.msapp
-├── workflows/
-│   └── onboarding-logicapp.json
-├── infrastructure/
-│   └── arm-template.json
-├── sharepoint/
-│   └── list-schema.md
-├── kql/
-│   ├── failed-runs.kql
-│   ├── onboarding-by-department.kql
-│   └── audit-trail.kql
-└── screenshots/
+├── LICENSE
+├── .gitignore
+└── docs/
+    ├── deployment-guide.md
+    ├── lessons-learned.md
+    ├── list-schema.md
+    ├── monitoring.md
+    └── security-model.md
 
 ## Author
 
