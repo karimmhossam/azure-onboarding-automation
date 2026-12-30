@@ -110,20 +110,7 @@ notify the IT team via email:
 - **Run Didn't Start**: catches connector outages
 
 
-## Lessons learned
 
-A real build, with real errors. The [`docs/lessons-learned.md`](docs/lessons-learned.md) 
-covers what went wrong and how I fixed it — including the UPN domain 
-constraint, the SharePoint Choice column type mismatch, the Logic Apps 
-`guid()` function format limitation, password complexity rejection, 
-the UsageLocation requirement for licensing, and the mailbox 
-provisioning delay.
-
-## Deployment
-
-See [`docs/deployment-guide.md`](docs/deployment-guide.md) for the 
-step-by-step setup, including required permissions, prerequisites, 
-and configuration.
 
 ## Repo structure
 ├── README.md
